@@ -38,22 +38,22 @@ Total: **231,872** lines of code across **757** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 32,684 · **Forks**: 1,058 · **Open issues**: 1,489 · **Contributors**: 361
+- **Stars**: 32,696 · **Forks**: 1,060 · **Open issues**: 1,489 · **Contributors**: 361
 
 ## Totals (cumulative)
 
-- **Releases**: 106 · **Merged PRs**: 2406 · **Open PRs**: 137 · **Closed issues**: 1205 · **Open issues**: 284 · **Commits**: 2710
+- **Releases**: 106 · **Merged PRs**: 2406 · **Open PRs**: 139 · **Closed issues**: 1205 · **Open issues**: 284 · **Commits**: 2710
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 8 | 126 | 44 | 10 | 29 | 201 |
-| last60d | 2026-09-29 | 13 | 308 | 70 | 30 | 46 | 421 |
-| 90d | 2026-08-30 | 16 | 484 | 88 | 54 | 50 | 581 |
-| last180d | 2026-06-01 | 31 | 774 | 117 | 122 | 77 | 899 |
-| 360d | 2025-12-03 | 59 | 1048 | 127 | 247 | 109 | 1208 |
-| last720d | 2024-12-08 | 72 | 1237 | 137 | 441 | 189 | 1430 |
+| 30d | 2026-10-30 | 7 | 122 | 45 | 9 | 27 | 0 |
+| last60d | 2026-09-30 | 13 | 305 | 71 | 30 | 45 | 0 |
+| 90d | 2026-08-31 | 16 | 476 | 89 | 54 | 50 | 0 |
+| last180d | 2026-06-02 | 31 | 774 | 119 | 122 | 77 | 0 |
+| 360d | 2025-12-04 | 59 | 1048 | 129 | 246 | 108 | 0 |
+| last720d | 2024-12-09 | 72 | 1234 | 139 | 440 | 189 | 1430 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:06:28Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:13:00Z._
