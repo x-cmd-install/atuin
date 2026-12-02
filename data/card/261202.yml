@@ -1,0 +1,224 @@
+about:
+  description: "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines"
+  license: MIT
+  homepage: https://atuin.sh
+  head: 29aaf63
+  archived: false
+  latestVersion: "v18.25.1"
+  latestRelease: "v18.25.1"
+  latestPrerelease: "v18.25.0-beta.1"
+  collectedAt: 2026-12-02T22:20:35Z
+timeline:
+  created: 2020-10-04
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-20
+  lastRelease: 2026-11-20
+  lastPrerelease: 2026-11-03
+popularity:
+  star: 32810
+  watcher: 75
+  fork: 1075
+  release: 106
+  contributor: 364
+  pullRequest: 3224
+  issue: 1494
+language:
+  Rust: 10412082
+  Shell: 121418
+  TypeScript: 99334
+  Fluent: 40306
+  Nix: 20787
+  Python: 13158
+  PowerShell: 11808
+  Nushell: 6495
+  Dockerfile: 4506
+  Lua: 4346
+  Xonsh: 4343
+  PLpgSQL: 3330
+  Tree-sitter Query: 2117
+  Luau: 1297
+  RenderScript: 2
+totalBytes: 10745329
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 6
+    mergedPR: 130
+    openPR: 35
+    closedIssue: 10
+    openIssue: 28
+    commit: 168
+  last60d:
+    since: 2026-10-03
+    release: 13
+    mergedPR: 309
+    openPR: 59
+    closedIssue: 32
+    openIssue: 43
+    commit: 390
+  last90d:
+    since: 2026-09-03
+    release: 15
+    mergedPR: 483
+    openPR: 78
+    closedIssue: 54
+    openIssue: 51
+    commit: 575
+  last180d:
+    since: 2026-06-05
+    release: 31
+    mergedPR: 792
+    openPR: 107
+    closedIssue: 124
+    openIssue: 77
+    commit: 919
+  last360d:
+    since: 2025-12-07
+    release: 59
+    mergedPR: 1067
+    openPR: 117
+    closedIssue: 253
+    openIssue: 105
+    commit: 1228
+  last720d:
+    since: 2024-12-12
+    release: 72
+    mergedPR: 1254
+    openPR: 126
+    closedIssue: 450
+    openIssue: 183
+    commit: 1453
+total:
+  release: 106
+  mergedPR: 2426
+  openPR: 126
+  closedIssue: 1216
+  openIssue: 278
+  commit: 2733
+---
+path: /home/runner/.x-repo/github.com/atuinsh/atuin
+collectedAt: 2026-12-02T22:20:49Z
+loc:
+  Rust:
+    code: 213703
+    comments: 6725
+    blanks: 24061
+    files: 684
+  Yaml:
+    code: 4944
+    comments: 12
+    blanks: 1011
+    files: 10
+  Json:
+    code: 4218
+    comments: 0
+    blanks: 2
+    files: 20
+  Protobuf:
+    code: 3455
+    comments: 3918
+    blanks: 543
+    files: 13
+  Toml:
+    code: 1610
+    comments: 656
+    blanks: 261
+    files: 44
+  TypeScript:
+    code: 1379
+    comments: 290
+    blanks: 240
+    files: 23
+  Sh:
+    code: 1263
+    comments: 387
+    blanks: 277
+    files: 9
+  Sql:
+    code: 876
+    comments: 230
+    blanks: 89
+    files: 81
+  Tsx:
+    code: 783
+    comments: 81
+    blanks: 59
+    files: 6
+  FreeMarker:
+    code: 585
+    comments: 0
+    blanks: 25
+    files: 8
+  Css:
+    code: 521
+    comments: 0
+    blanks: 75
+    files: 2
+  Python:
+    code: 502
+    comments: 24
+    blanks: 115
+    files: 7
+  Bash:
+    code: 494
+    comments: 247
+    blanks: 100
+    files: 2
+  Nix:
+    code: 443
+    comments: 81
+    blanks: 35
+    files: 4
+  Zsh:
+    code: 213
+    comments: 50
+    blanks: 50
+    files: 2
+  Fish:
+    code: 199
+    comments: 21
+    blanks: 40
+    files: 1
+  PowerShell:
+    code: 183
+    comments: 40
+    blanks: 41
+    files: 1
+  Svg:
+    code: 162
+    comments: 1
+    blanks: 0
+    files: 17
+  Scheme:
+    code: 72
+    comments: 15
+    blanks: 30
+    files: 1
+  Html:
+    code: 47
+    comments: 0
+    blanks: 2
+    files: 2
+  Dockerfile:
+    code: 46
+    comments: 1
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 7222
+    blanks: 3208
+    files: 64
+  Text:
+    code: 0
+    comments: 265
+    blanks: 45
+    files: 17
+total:
+  code: 236881
+  comments: 42522
+  blanks: 32237
+  files: 1019
+---
+
+---
