@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 20462050,
       "digest": "sha256:d339516ed61ea550b0bfd3c5376f54d1b33a76aadaa3afb8485720b9abdd1c97",
-      "download_count": 930,
+      "download_count": 1191,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:f345113e492a13c84af9c8d8f7fc6744578a8670927f6df75ff7aede86791ee8",
-      "download_count": 62,
+      "download_count": 99,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:36Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 21798912,
       "digest": "sha256:ace4afce1197421349ed9756bf599e1255e97391514c53225aaaff35b6484fab",
-      "download_count": 24,
+      "download_count": 29,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-pc-windows-msvc.msi"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:36971ebc3e38f2b18f598ab3bf03108614a40bca2b8b83ea0f9d8994c12edcd1",
-      "download_count": 41,
+      "download_count": 69,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:36Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-pc-windows-msvc.msi.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 22089572,
       "digest": "sha256:ff3c7c3f4a4dbc07f9e815fd46757f69c7e8ad87f62a6e35e58fae2ca71a506d",
-      "download_count": 25,
+      "download_count": 29,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-pc-windows-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:c781d314de17f9f22444bcbd8996a05ce7c0f6d8a1062edea63ad168e017b8e5",
-      "download_count": 21,
+      "download_count": 26,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:36Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-pc-windows-msvc.zip.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24040465,
       "digest": "sha256:f357ccfa8990c7049f937c9f4fdf0b644720980c25145aeea07354c3102e2461",
-      "download_count": 410,
+      "download_count": 557,
       "created_at": "2026-12-03T03:16:36Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:d29144d552c8c92046b6c84c9792ce53bc44bd8f374bd48b7bacbd0408c304cf",
-      "download_count": 43,
+      "download_count": 50,
       "created_at": "2026-12-03T03:16:37Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 24046782,
       "digest": "sha256:00869644839922675c5ab9533a4a982bc0256d62d627f84b55ead35ebba4b911",
-      "download_count": 290,
+      "download_count": 399,
       "created_at": "2026-12-03T03:16:37Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:4554bae9c5ff3a60de39347057af48467fb8d9914b559ab49eff5d13bf7dc648",
-      "download_count": 43,
+      "download_count": 70,
       "created_at": "2026-12-03T03:16:37Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 21463,
       "digest": "sha256:099331121532d66498da6a0bbba67e50204c3edd97032fc85f18fc701a8d71c5",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-03T03:16:37Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-installer.ps1"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 57043,
       "digest": "sha256:c51d18cdaf8cd11f0de7c870ca52aceea3b8be36818cf45a360cff2c57ace89b",
-      "download_count": 2163,
+      "download_count": 2751,
       "created_at": "2026-12-03T03:16:37Z",
       "updated_at": "2026-12-03T03:16:37Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-installer.sh"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5232796,
       "digest": "sha256:90fb450ac373ff5a8291a24b6a93e538e9f1308047ee0423eaeb5f31552e2ead",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-apple-darwin.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:0694e231d844e82c50bc6018250413be24aae1baa98381d665beb1a10fe91412",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-apple-darwin.tar.gz.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 5548453,
       "digest": "sha256:337a4631bede2a9fa68a38c6a35c0bef1653b8601ee1b8a5f8abb79f4b83dafe",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-pc-windows-msvc.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:b2ce6527c55d8f95b233f766450f198401623045d1971c91a422b7bd3a09f05e",
-      "download_count": 13,
+      "download_count": 18,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-pc-windows-msvc.zip.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 8012362,
       "digest": "sha256:5a29fbb63b2a84699bba6dd85a6e872b163b2abd8c19644ddc9cac617e1e3ac8",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:39Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-unknown-linux-gnu.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:c1c60ef2d442411f2b487fe65048607005e155516653e03e027cda02889278c0",
-      "download_count": 14,
+      "download_count": 20,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:38Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 7977440,
       "digest": "sha256:3cf7d984da527b28f15ac576be2727494acfc8c4efbbbe87a90ff6bf9066f31d",
-      "download_count": 28,
+      "download_count": 32,
       "created_at": "2026-12-03T03:16:38Z",
       "updated_at": "2026-12-03T03:16:39Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-unknown-linux-musl.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:12c8701c940f79e6ed84484d3e90a886abca7d90eccd1b98bf27126606a7bab1",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:39Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 21659,
       "digest": "sha256:56519550e0f4d9d46fe5420d29859b6a30e20d8027be9e26f9fc865893a2bf60",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:39Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-installer.ps1"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 57498,
       "digest": "sha256:eab151f566d652234c6df4c65b58cf2b25c47b7379f8c8656f80bd8e010969bc",
-      "download_count": 26,
+      "download_count": 33,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:39Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-installer.sh"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 5563652,
       "digest": "sha256:6f23248454601e8d011bc6fd472f261316052b021c0d7a28233268bf8021ad61",
-      "download_count": 25,
+      "download_count": 27,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:40Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-apple-darwin.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:53e979d4debe1426336e1fb50d0847acd1bae9f0056d429267b7353599c3415e",
-      "download_count": 15,
+      "download_count": 20,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:39Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-apple-darwin.tar.gz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 5997496,
       "digest": "sha256:1bf68adf0e6597fa492cf4a5d46493673e56bbf5376235fed2bb87e8a0a6c904",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:40Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-pc-windows-msvc.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:83f907cf23c804c610ea60b28be0023243cb5c0efe263bdc879a97d0d5caed67",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:40Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-pc-windows-msvc.zip.sha256"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 7914186,
       "digest": "sha256:8a1748d68f221f112e3a04fd8464e9af3233580ef677e9f630205cba6eac734c",
-      "download_count": 85,
+      "download_count": 104,
       "created_at": "2026-12-03T03:16:39Z",
       "updated_at": "2026-12-03T03:16:40Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-unknown-linux-gnu.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:880d2c8cd9c41db6e2c997d40f9fe648840c124733154590e20734f800fa6a13",
-      "download_count": 24,
+      "download_count": 30,
       "created_at": "2026-12-03T03:16:40Z",
       "updated_at": "2026-12-03T03:16:40Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8234611,
       "digest": "sha256:2da892753ab6bf7da1e7e9fa257a1636251961507f76753f79c5ccad52fb0c01",
-      "download_count": 44,
+      "download_count": 53,
       "created_at": "2026-12-03T03:16:40Z",
       "updated_at": "2026-12-03T03:16:41Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-unknown-linux-musl.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:fb0c0eafdb75352ac1c0ed27d20be60448866e9e7c3f7542f82aecb03c7ec4ce",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-03T03:16:40Z",
       "updated_at": "2026-12-03T03:16:40Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-server-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 22135927,
       "digest": "sha256:35d31a07a02a94851ed23d91cced196f997c34f0967170a2f9697b6f0f804724",
-      "download_count": 70,
+      "download_count": 94,
       "created_at": "2026-12-03T03:16:40Z",
       "updated_at": "2026-12-03T03:16:41Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-apple-darwin.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:361b5fa5bcd98b8b998acf2d53cd2ff65d0e5f16dbe8bc2251a971e3f405b332",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-12-03T03:16:40Z",
       "updated_at": "2026-12-03T03:16:41Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-apple-darwin.tar.gz.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 23973888,
       "digest": "sha256:86bf1a34535a96c2369ce5cda8fef8ec09e1e3669734a66247b1c1d2e38fb9ed",
-      "download_count": 235,
+      "download_count": 362,
       "created_at": "2026-12-03T03:16:40Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-pc-windows-msvc.msi"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:fbde79bb271c38abf31a61c85eb7fda38c53e4ad4abe9eb282ac8457a02445e7",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-03T03:16:41Z",
       "updated_at": "2026-12-03T03:16:41Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-pc-windows-msvc.msi.sha256"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 24251788,
       "digest": "sha256:1f2f5f2fdefa558841b11f34414679fafefb4537debe7087530e36b3b1f2ffeb",
-      "download_count": 826,
+      "download_count": 977,
       "created_at": "2026-12-03T03:16:41Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-pc-windows-msvc.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:653eac2035c81ab7aada3960c70d57f4c112b7a1742a2187726880ca834c9f56",
-      "download_count": 29,
+      "download_count": 34,
       "created_at": "2026-12-03T03:16:41Z",
       "updated_at": "2026-12-03T03:16:41Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-pc-windows-msvc.zip.sha256"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 25210730,
       "digest": "sha256:46c3881c3ed7e1d9e4172c0b291a51a15b8286747550602ad76195d4223a1508",
-      "download_count": 3076,
+      "download_count": 4275,
       "created_at": "2026-12-03T03:16:41Z",
       "updated_at": "2026-12-03T03:16:43Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:718ae35171a3286f1b6afb6a763faa4aa0a1bd8413b22e46df28a093e3451fb2",
-      "download_count": 647,
+      "download_count": 922,
       "created_at": "2026-12-03T03:16:41Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 25655498,
       "digest": "sha256:3a5dfc6c8d627c3e21721c68f4705c6c50c579b6df5ca7c833d22b72a0e41c1f",
-      "download_count": 923,
+      "download_count": 1231,
       "created_at": "2026-12-03T03:16:41Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-musl.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:2e10f65dd1dd9f47f4d3949b1007ed8e52c95307e5a58f80d289bdfd49bfc334",
-      "download_count": 113,
+      "download_count": 157,
       "created_at": "2026-12-03T03:16:42Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 83276,
       "digest": "sha256:a0af087c9e848ef723512eca4b6532df03c4c7f6a8bdcbdcc2eadb6405b5fb55",
-      "download_count": 612,
+      "download_count": 893,
       "created_at": "2026-12-03T03:16:42Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/dist-manifest.json"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 1972,
       "digest": "sha256:b197fc82b2f4c708f7b752b896a9b701e4a39fdf11ad70ec6947169d2b4342d4",
-      "download_count": 16,
+      "download_count": 23,
       "created_at": "2026-12-03T03:16:42Z",
       "updated_at": "2026-12-03T03:16:42Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/sha256.sum"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 4331937,
       "digest": "sha256:65e6519b521220976867d5dedd00b38ba1fdf6a5109ade08c4225d62b3ec344a",
-      "download_count": 167,
+      "download_count": 192,
       "created_at": "2026-12-03T03:16:43Z",
       "updated_at": "2026-12-03T03:16:43Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/source.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:2aa716931e249d393e5b773e637b0dfa2deffae99ac099f46bf9830503c94bd6",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-03T03:16:43Z",
       "updated_at": "2026-12-03T03:16:43Z",
       "browser_download_url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/source.tar.gz.sha256"
