@@ -14,14 +14,14 @@ x install atuin
 
 ## Code insight
 
-Total: **388,457** lines of code across **1270** files in the top 5 languages.
+Total: **391,740** lines of code across **1277** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 359,932 | 8,514 | 38,728 | 1119 |
+| Rust | 363,191 | 8,583 | 39,130 | 1126 |
 | Yaml | 5,077 | 12 | 1,012 | 10 |
 | Json | 4,231 | 0 | 2 | 21 |
-| Protobuf | 3,872 | 4,087 | 621 | 15 |
+| Protobuf | 3,878 | 4,092 | 621 | 15 |
 | Sh | 2,968 | 827 | 389 | 105 |
 
 ## Source
@@ -32,77 +32,77 @@ Total: **388,457** lines of code across **1270** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v18.28.0` (2026-12-12)
-- **Last commit**: 2026-12-17
+- **Latest**: `v18.29.0` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 33,001 · **Forks**: 1,100 · **Open issues**: 1,522 · **Contributors**: 382
+- **Stars**: 33,015 · **Forks**: 1,101 · **Open issues**: 1,523 · **Contributors**: 382
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 2539 · **Open PRs**: 118 · **Closed issues**: 1235 · **Open issues**: 287 · **Commits**: 2875
+- **Releases**: 110 · **Merged PRs**: 2546 · **Open PRs**: 117 · **Closed issues**: 1237 · **Open issues**: 286 · **Commits**: 2883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 5 | 141 | 49 | 14 | 33 | 219 |
-| last60d | 2026-10-18 | 12 | 332 | 70 | 35 | 51 | 442 |
-| 90d | 2026-09-18 | 17 | 496 | 85 | 55 | 65 | 634 |
-| last180d | 2026-06-20 | 34 | 893 | 107 | 128 | 89 | 1053 |
-| 360d | 2025-12-22 | 62 | 1168 | 112 | 260 | 119 | 1365 |
-| last720d | 2024-12-27 | 75 | 1362 | 118 | 459 | 190 | 1595 |
+| 30d | 2026-11-18 | 6 | 145 | 48 | 16 | 31 | 227 |
+| last60d | 2026-10-19 | 13 | 331 | 69 | 37 | 49 | 450 |
+| 90d | 2026-09-19 | 18 | 498 | 84 | 57 | 64 | 642 |
+| last180d | 2026-06-21 | 35 | 900 | 106 | 129 | 88 | 1061 |
+| 360d | 2025-12-23 | 63 | 1175 | 111 | 260 | 118 | 1373 |
+| last720d | 2024-12-28 | 75 | 1367 | 117 | 459 | 189 | 1595 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [atuin-aarch64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
-| [atuin-aarch64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz.sha256) | 101 B | `native/darwin/arm64` |
-| [atuin-aarch64-pc-windows-msvc.msi](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-pc-windows-msvc.msi) | 22.1 MiB | `native/win/arm64` |
-| [atuin-aarch64-pc-windows-msvc.msi.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-pc-windows-msvc.msi.sha256) | 101 B | `native/win/arm64` |
-| [atuin-aarch64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-pc-windows-msvc.zip) | 22.4 MiB | `native/win/arm64` |
-| [atuin-aarch64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-pc-windows-msvc.zip.sha256) | 101 B | `native/win/arm64` |
-| [atuin-aarch64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-gnu.tar.gz) | 27.1 MiB | `native/linux/arm64/glibc` |
-| [atuin-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-gnu.tar.gz.sha256) | 106 B | `native/linux/arm64/glibc` |
-| [atuin-aarch64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz) | 27.1 MiB | `native/linux/arm64/musl` |
-| [atuin-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz.sha256) | 107 B | `native/linux/arm64/musl` |
-| [atuin-installer.ps1](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-installer.ps1) | 21.0 KiB | `other` |
-| [atuin-installer.sh](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-installer.sh) | 55.7 KiB | `other` |
-| [atuin-server-aarch64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-apple-darwin.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
-| [atuin-server-aarch64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/arm64` |
-| [atuin-server-aarch64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-pc-windows-msvc.zip) | 5.3 MiB | `native/win/arm64` |
-| [atuin-server-aarch64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/arm64` |
-| [atuin-server-aarch64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-unknown-linux-gnu.tar.gz) | 7.6 MiB | `native/linux/arm64/glibc` |
-| [atuin-server-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/arm64/glibc` |
-| [atuin-server-aarch64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-unknown-linux-musl.tar.gz) | 7.5 MiB | `native/linux/arm64/musl` |
-| [atuin-server-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/arm64/musl` |
-| [atuin-server-installer.ps1](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-installer.ps1) | 21.2 KiB | `other` |
-| [atuin-server-installer.sh](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-installer.sh) | 56.2 KiB | `other` |
-| [atuin-server-x86_64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-apple-darwin.tar.gz) | 5.2 MiB | `native/darwin/x64` |
-| [atuin-server-x86_64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/x64` |
-| [atuin-server-x86_64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-pc-windows-msvc.zip) | 5.7 MiB | `native/win/x64` |
-| [atuin-server-x86_64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-pc-windows-msvc.zip.sha256) | 107 B | `native/win/x64` |
-| [atuin-server-x86_64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-unknown-linux-gnu.tar.gz) | 7.4 MiB | `native/linux/x64/glibc` |
-| [atuin-server-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/x64/glibc` |
-| [atuin-server-x86_64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-unknown-linux-musl.tar.gz) | 7.7 MiB | `native/linux/x64/musl` |
-| [atuin-server-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
-| [atuin-x86_64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-apple-darwin.tar.gz) | 25.3 MiB | `native/darwin/x64` |
-| [atuin-x86_64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-apple-darwin.tar.gz.sha256) | 100 B | `native/darwin/x64` |
-| [atuin-x86_64-pc-windows-msvc.msi](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.msi) | 24.2 MiB | `native/win/x64` |
-| [atuin-x86_64-pc-windows-msvc.msi.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.msi.sha256) | 100 B | `native/win/x64` |
-| [atuin-x86_64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip) | 24.5 MiB | `native/win/x64` |
-| [atuin-x86_64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip.sha256) | 100 B | `native/win/x64` |
-| [atuin-x86_64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-gnu.tar.gz) | 28.4 MiB | `native/linux/x64/glibc` |
-| [atuin-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-gnu.tar.gz.sha256) | 105 B | `native/linux/x64/glibc` |
-| [atuin-x86_64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz) | 28.8 MiB | `native/linux/x64/musl` |
-| [atuin-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz.sha256) | 106 B | `native/linux/x64/musl` |
-| [dist-manifest.json](https://github.com/atuinsh/atuin/releases/download/v18.28.0/dist-manifest.json) | 68.2 KiB | `other` |
-| [sha256.sum](https://github.com/atuinsh/atuin/releases/download/v18.28.0/sha256.sum) | 1.9 KiB | `other` |
-| [source.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz) | 5.6 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz.sha256) | 81 B | `other` |
+| [atuin-aarch64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz) | 24.5 MiB | `native/darwin/arm64` |
+| [atuin-aarch64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz.sha256) | 101 B | `native/darwin/arm64` |
+| [atuin-aarch64-pc-windows-msvc.msi](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-pc-windows-msvc.msi) | 23.3 MiB | `native/win/arm64` |
+| [atuin-aarch64-pc-windows-msvc.msi.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-pc-windows-msvc.msi.sha256) | 101 B | `native/win/arm64` |
+| [atuin-aarch64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-pc-windows-msvc.zip) | 23.6 MiB | `native/win/arm64` |
+| [atuin-aarch64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-pc-windows-msvc.zip.sha256) | 101 B | `native/win/arm64` |
+| [atuin-aarch64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-gnu.tar.gz) | 28.2 MiB | `native/linux/arm64/glibc` |
+| [atuin-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-gnu.tar.gz.sha256) | 106 B | `native/linux/arm64/glibc` |
+| [atuin-aarch64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-musl.tar.gz) | 28.3 MiB | `native/linux/arm64/musl` |
+| [atuin-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-musl.tar.gz.sha256) | 107 B | `native/linux/arm64/musl` |
+| [atuin-installer.ps1](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-installer.ps1) | 21.0 KiB | `other` |
+| [atuin-installer.sh](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-installer.sh) | 55.7 KiB | `other` |
+| [atuin-server-aarch64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-apple-darwin.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
+| [atuin-server-aarch64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/arm64` |
+| [atuin-server-aarch64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-pc-windows-msvc.zip) | 5.3 MiB | `native/win/arm64` |
+| [atuin-server-aarch64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/arm64` |
+| [atuin-server-aarch64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-unknown-linux-gnu.tar.gz) | 7.6 MiB | `native/linux/arm64/glibc` |
+| [atuin-server-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/arm64/glibc` |
+| [atuin-server-aarch64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-unknown-linux-musl.tar.gz) | 7.5 MiB | `native/linux/arm64/musl` |
+| [atuin-server-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-aarch64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/arm64/musl` |
+| [atuin-server-installer.ps1](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-installer.ps1) | 21.2 KiB | `other` |
+| [atuin-server-installer.sh](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-installer.sh) | 56.2 KiB | `other` |
+| [atuin-server-x86_64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-apple-darwin.tar.gz) | 5.3 MiB | `native/darwin/x64` |
+| [atuin-server-x86_64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/x64` |
+| [atuin-server-x86_64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-pc-windows-msvc.zip) | 5.7 MiB | `native/win/x64` |
+| [atuin-server-x86_64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-pc-windows-msvc.zip.sha256) | 107 B | `native/win/x64` |
+| [atuin-server-x86_64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/linux/x64/glibc` |
+| [atuin-server-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/x64/glibc` |
+| [atuin-server-x86_64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-unknown-linux-musl.tar.gz) | 7.7 MiB | `native/linux/x64/musl` |
+| [atuin-server-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-server-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
+| [atuin-x86_64-apple-darwin.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-apple-darwin.tar.gz) | 26.4 MiB | `native/darwin/x64` |
+| [atuin-x86_64-apple-darwin.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-apple-darwin.tar.gz.sha256) | 100 B | `native/darwin/x64` |
+| [atuin-x86_64-pc-windows-msvc.msi](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.msi) | 25.5 MiB | `native/win/x64` |
+| [atuin-x86_64-pc-windows-msvc.msi.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.msi.sha256) | 100 B | `native/win/x64` |
+| [atuin-x86_64-pc-windows-msvc.zip](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.zip) | 25.8 MiB | `native/win/x64` |
+| [atuin-x86_64-pc-windows-msvc.zip.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.zip.sha256) | 100 B | `native/win/x64` |
+| [atuin-x86_64-unknown-linux-gnu.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-gnu.tar.gz) | 29.5 MiB | `native/linux/x64/glibc` |
+| [atuin-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-gnu.tar.gz.sha256) | 105 B | `native/linux/x64/glibc` |
+| [atuin-x86_64-unknown-linux-musl.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-musl.tar.gz) | 30.2 MiB | `native/linux/x64/musl` |
+| [atuin-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-musl.tar.gz.sha256) | 106 B | `native/linux/x64/musl` |
+| [dist-manifest.json](https://github.com/atuinsh/atuin/releases/download/v18.29.0/dist-manifest.json) | 69.2 KiB | `other` |
+| [sha256.sum](https://github.com/atuinsh/atuin/releases/download/v18.29.0/sha256.sum) | 1.9 KiB | `other` |
+| [source.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz) | 6.5 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -113,4 +113,4 @@ Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:39:56Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:23:42Z._
