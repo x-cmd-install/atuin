@@ -14,12 +14,12 @@ x install atuin
 
 ## Code insight
 
-Total: **392,893** lines of code across **1280** files in the top 5 languages.
+Total: **393,364** lines of code across **1280** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 364,311 | 8,649 | 39,278 | 1129 |
-| Yaml | 5,077 | 12 | 1,012 | 10 |
+| Rust | 364,781 | 8,662 | 39,309 | 1129 |
+| Yaml | 5,078 | 12 | 1,012 | 10 |
 | Json | 4,231 | 0 | 2 | 21 |
 | Protobuf | 3,878 | 4,092 | 621 | 15 |
 | Sh | 2,968 | 827 | 389 | 105 |
@@ -33,27 +33,27 @@ Total: **392,893** lines of code across **1280** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v18.29.0` (2026-12-18)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 33,059 · **Forks**: 1,103 · **Open issues**: 1,525 · **Contributors**: 382
+- **Stars**: 33,074 · **Forks**: 1,105 · **Open issues**: 1,529 · **Contributors**: 382
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 2548 · **Open PRs**: 117 · **Closed issues**: 1238 · **Open issues**: 287 · **Commits**: 2885
+- **Releases**: 110 · **Merged PRs**: 2554 · **Open PRs**: 122 · **Closed issues**: 1239 · **Open issues**: 290 · **Commits**: 2891
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 120 | 45 | 14 | 29 | 181 |
-| last60d | 2026-10-22 | 13 | 305 | 66 | 36 | 50 | 400 |
-| 90d | 2026-09-22 | 18 | 475 | 82 | 55 | 65 | 604 |
-| last180d | 2026-06-24 | 35 | 901 | 106 | 129 | 89 | 1057 |
-| 360d | 2025-12-26 | 63 | 1176 | 110 | 261 | 118 | 1375 |
-| last720d | 2024-12-31 | 75 | 1367 | 117 | 459 | 183 | 1596 |
+| 30d | 2026-11-22 | 4 | 126 | 50 | 14 | 32 | 187 |
+| last60d | 2026-10-23 | 12 | 305 | 68 | 37 | 53 | 406 |
+| 90d | 2026-09-23 | 17 | 472 | 86 | 55 | 67 | 610 |
+| last180d | 2026-06-25 | 35 | 907 | 111 | 130 | 92 | 1063 |
+| 360d | 2025-12-27 | 63 | 1181 | 115 | 262 | 121 | 1381 |
+| last720d | 2025-01-01 | 75 | 1373 | 122 | 459 | 186 | 1602 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:35:36Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:53:32Z._
