@@ -38,22 +38,22 @@ Total: **397,426** lines of code across **1287** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 33,107 · **Forks**: 1,107 · **Open issues**: 1,531 · **Contributors**: 382
+- **Stars**: 33,115 · **Forks**: 1,107 · **Open issues**: 1,531 · **Contributors**: 382
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 2561 · **Open PRs**: 128 · **Closed issues**: 1241 · **Open issues**: 290 · **Commits**: 2899
+- **Releases**: 110 · **Merged PRs**: 2561 · **Open PRs**: 127 · **Closed issues**: 1241 · **Open issues**: 290 · **Commits**: 2899
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 116 | 54 | 15 | 29 | 195 |
-| last60d | 2026-10-26 | 12 | 293 | 73 | 38 | 53 | 414 |
-| 90d | 2026-09-26 | 17 | 463 | 91 | 53 | 66 | 618 |
-| last180d | 2026-06-28 | 35 | 911 | 117 | 131 | 92 | 1071 |
-| 360d | 2025-12-30 | 63 | 1188 | 121 | 264 | 121 | 1389 |
-| last720d | 2025-01-04 | 75 | 1378 | 128 | 458 | 185 | 1609 |
+| 30d | 2026-11-26 | 4 | 115 | 52 | 15 | 29 | 195 |
+| last60d | 2026-10-27 | 12 | 285 | 72 | 38 | 52 | 414 |
+| 90d | 2026-09-27 | 17 | 457 | 89 | 52 | 66 | 618 |
+| last180d | 2026-06-29 | 35 | 910 | 116 | 131 | 92 | 1071 |
+| 360d | 2025-12-31 | 63 | 1188 | 120 | 262 | 121 | 1389 |
+| last720d | 2025-01-05 | 75 | 1378 | 127 | 456 | 184 | 1609 |
 
 ## Release assets
 
@@ -104,6 +104,23 @@ Total: **397,426** lines of code across **1287** files in the top 5 languages.
 | [source.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz) | 6.5 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **164** distros on [repology.org](https://repology.org/project/atuin). **24** are ✅ on the latest upstream release, **124** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `18.23.0` | 🪦 legacy |
+| Debian 13 | `18.6.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `18.8.0` | ⚠️ outdated |
+| Arch | `18.29.0` | ✅ latest |
+| Homebrew | `18.29.0` | ✅ latest |
+| Fedora rawhide | `18.12.1` | ⚠️ outdated |
+| Nix unstable | `18.28.0` | ⚠️ outdated |
+| Void | `18.24.8` | ⚠️ outdated |
+| Alpine edge | `18.23.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `18.28.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `atuin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +130,4 @@ Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:03:48Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:59:30Z._
