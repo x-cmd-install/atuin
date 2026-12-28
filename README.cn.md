@@ -38,22 +38,22 @@ x install atuin
 
 ## 流行度
 
-- **Star**: 33,115 · **Fork**: 1,107 · **开放 issue**: 1,531 · **贡献者**: 382
+- **Star**: 33,135 · **Fork**: 1,114 · **开放 issue**: 1,534 · **贡献者**: 382
 
 ## 累计统计
 
-- **发布数**: 110 · **已合并 PR**: 2561 · **开放 PR**: 127 · **已关闭 issue**: 1241 · **开放 issue**: 290 · **提交数**: 2899
+- **发布数**: 110 · **已合并 PR**: 2561 · **开放 PR**: 132 · **已关闭 issue**: 1241 · **开放 issue**: 293 · **提交数**: 2899
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 115 | 52 | 15 | 29 | 195 |
-| last60d | 2026-10-27 | 12 | 285 | 72 | 38 | 52 | 414 |
-| 90d | 2026-09-27 | 17 | 457 | 89 | 52 | 66 | 618 |
-| last180d | 2026-06-29 | 35 | 910 | 116 | 131 | 92 | 1071 |
-| 360d | 2025-12-31 | 63 | 1188 | 120 | 262 | 121 | 1389 |
-| last720d | 2025-01-05 | 75 | 1378 | 127 | 456 | 184 | 1609 |
+| 30d | 2026-11-28 | 4 | 114 | 56 | 15 | 30 | 108 |
+| last60d | 2026-10-29 | 12 | 262 | 76 | 32 | 52 | 352 |
+| 90d | 2026-09-29 | 17 | 446 | 91 | 52 | 69 | 586 |
+| last180d | 2026-07-01 | 35 | 909 | 121 | 129 | 95 | 1065 |
+| 360d | 2026-01-02 | 63 | 1188 | 125 | 262 | 124 | 1388 |
+| last720d | 2025-01-07 | 75 | 1378 | 132 | 453 | 187 | 1609 |
 
 ## Release 资产
 
@@ -104,23 +104,6 @@ x install atuin
 | [source.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz) | 6.5 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz.sha256) | 81 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/atuin) 上共有 **164** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**124** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `18.23.0` | 🪦 legacy |
-| Debian 13 | `18.6.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `18.8.0` | ⚠️ outdated |
-| Arch | `18.29.0` | ✅ latest |
-| Homebrew | `18.29.0` | ✅ latest |
-| Fedora rawhide | `18.12.1` | ⚠️ outdated |
-| Nix unstable | `18.28.0` | ⚠️ outdated |
-| Void | `18.24.8` | ⚠️ outdated |
-| Alpine edge | `18.23.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `18.28.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 atuin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `atuin` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -130,4 +113,4 @@ atuin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:59:31Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:47:24Z._
