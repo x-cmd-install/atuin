@@ -14,11 +14,11 @@ x install atuin
 
 ## Code insight
 
-Total: **408,201** lines of code across **1335** files in the top 5 languages.
+Total: **408,282** lines of code across **1335** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 379,309 | 8,891 | 40,566 | 1183 |
+| Rust | 379,390 | 8,894 | 40,571 | 1183 |
 | Yaml | 5,080 | 12 | 1,012 | 10 |
 | Json | 4,232 | 0 | 2 | 22 |
 | Protobuf | 3,928 | 4,103 | 631 | 15 |
@@ -33,27 +33,27 @@ Total: **408,201** lines of code across **1335** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v18.30.1` (2026-12-31)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 33,152 · **Forks**: 1,122 · **Open issues**: 1,535 · **Contributors**: 392
+- **Stars**: 33,163 · **Forks**: 1,122 · **Open issues**: 1,538 · **Contributors**: 391
 
 ## Totals (cumulative)
 
-- **Releases**: 112 · **Merged PRs**: 2623 · **Open PRs**: 119 · **Closed issues**: 1260 · **Open issues**: 275 · **Commits**: 2963
+- **Releases**: 112 · **Merged PRs**: 2624 · **Open PRs**: 124 · **Closed issues**: 1260 · **Open issues**: 278 · **Commits**: 2965
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 6 | 158 | 52 | 21 | 21 | 172 |
-| last60d | 2026-11-01 | 12 | 307 | 71 | 38 | 42 | 416 |
-| 90d | 2026-10-02 | 19 | 486 | 81 | 61 | 57 | 650 |
-| last180d | 2026-07-04 | 37 | 968 | 111 | 140 | 84 | 1129 |
-| 360d | 2026-01-05 | 65 | 1249 | 113 | 275 | 111 | 1452 |
-| last720d | 2025-01-10 | 77 | 1439 | 119 | 462 | 171 | 1668 |
+| 30d | 2026-12-02 | 6 | 154 | 57 | 20 | 24 | 174 |
+| last60d | 2026-11-02 | 12 | 302 | 74 | 37 | 45 | 418 |
+| 90d | 2026-10-03 | 19 | 485 | 86 | 60 | 59 | 652 |
+| last180d | 2026-07-05 | 37 | 968 | 116 | 139 | 86 | 1131 |
+| 360d | 2026-01-06 | 65 | 1250 | 118 | 275 | 113 | 1454 |
+| last720d | 2025-01-11 | 77 | 1440 | 124 | 462 | 173 | 1670 |
 
 ## Release assets
 
@@ -104,23 +104,6 @@ Total: **408,201** lines of code across **1335** files in the top 5 languages.
 | [source.tar.gz](https://github.com/atuinsh/atuin/releases/download/v18.30.1/source.tar.gz) | 6.7 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/atuinsh/atuin/releases/download/v18.30.1/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **164** distros on [repology.org](https://repology.org/project/atuin). **15** are ✅ on the latest upstream release, **133** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `18.23.0` | 🪦 legacy |
-| Debian 13 | `18.6.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `18.8.0` | ⚠️ outdated |
-| Arch | `18.30.0` | ✅ latest |
-| Homebrew | `18.30.0` | ✅ latest |
-| Fedora rawhide | `18.12.1` | ⚠️ outdated |
-| Nix unstable | `18.29.0` | ⚠️ outdated |
-| Void | `18.24.8` | ⚠️ outdated |
-| Alpine edge | `18.29.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `18.28.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `atuin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -130,4 +113,4 @@ Install metadata for atuin lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:38Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:42:42Z._
