@@ -1,0 +1,253 @@
+about:
+  description: "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines"
+  license: MIT
+  homepage: https://atuin.sh
+  head: 02ef081
+  archived: false
+  latestVersion: "v18.30.1"
+  latestRelease: "v18.30.1"
+  latestPrerelease: "v18.25.0-beta.1"
+  collectedAt: 2027-01-02T07:26:34Z
+timeline:
+  created: 2020-10-04
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 2026-11-03
+popularity:
+  star: 33173
+  watcher: 75
+  fork: 1125
+  release: 112
+  contributor: 391
+  pullRequest: 3468
+  issue: 1540
+language:
+  Rust: 18041083
+  Shell: 212430
+  TypeScript: 150215
+  Python: 67322
+  Fluent: 66821
+  WGSL: 21908
+  Swift: 21087
+  Nix: 20806
+  PowerShell: 11986
+  Nushell: 7534
+  HTML: 5791
+  Dockerfile: 4525
+  Lua: 4364
+  Xonsh: 4345
+  JavaScript: 3874
+  Luau: 3845
+  PLpgSQL: 3330
+  LLVM TableGen: 3175
+  RenderScript: 1
+totalBytes: 18654442
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 6
+    mergedPR: 143
+    openPR: 57
+    closedIssue: 18
+    openIssue: 25
+    commit: 177
+  last60d:
+    since: 2026-11-03
+    release: 12
+    mergedPR: 296
+    openPR: 77
+    closedIssue: 36
+    openIssue: 46
+    commit: 421
+  last90d:
+    since: 2026-10-04
+    release: 19
+    mergedPR: 488
+    openPR: 87
+    closedIssue: 59
+    openIssue: 61
+    commit: 655
+  last180d:
+    since: 2026-07-06
+    release: 37
+    mergedPR: 969
+    openPR: 119
+    closedIssue: 136
+    openIssue: 88
+    commit: 1134
+  last360d:
+    since: 2026-01-07
+    release: 65
+    mergedPR: 1253
+    openPR: 121
+    closedIssue: 274
+    openIssue: 114
+    commit: 1457
+  last720d:
+    since: 2025-01-12
+    release: 77
+    mergedPR: 1442
+    openPR: 127
+    closedIssue: 461
+    openIssue: 175
+    commit: 1673
+total:
+  release: 112
+  mergedPR: 2627
+  openPR: 127
+  closedIssue: 1260
+  openIssue: 280
+  commit: 2968
+---
+path: /home/runner/.x-repo/github.com/atuinsh/atuin
+collectedAt: 2027-01-02T07:26:46Z
+loc:
+  Rust:
+    code: 378997
+    comments: 8839
+    blanks: 40444
+    files: 1183
+  Yaml:
+    code: 5080
+    comments: 12
+    blanks: 1012
+    files: 10
+  Json:
+    code: 4232
+    comments: 0
+    blanks: 2
+    files: 22
+  Protobuf:
+    code: 3928
+    comments: 4103
+    blanks: 631
+    files: 15
+  Sh:
+    code: 2968
+    comments: 827
+    blanks: 389
+    files: 105
+  TypeScript:
+    code: 2252
+    comments: 434
+    blanks: 293
+    files: 25
+  Toml:
+    code: 1977
+    comments: 766
+    blanks: 320
+    files: 48
+  Python:
+    code: 1735
+    comments: 56
+    blanks: 347
+    files: 30
+  Sql:
+    code: 1206
+    comments: 350
+    blanks: 126
+    files: 99
+  Tsx:
+    code: 953
+    comments: 92
+    blanks: 62
+    files: 6
+  FreeMarker:
+    code: 860
+    comments: 0
+    blanks: 29
+    files: 8
+  Css:
+    code: 527
+    comments: 1
+    blanks: 76
+    files: 2
+  Bash:
+    code: 522
+    comments: 255
+    blanks: 100
+    files: 2
+  WGSL:
+    code: 453
+    comments: 75
+    blanks: 56
+    files: 8
+  Nix:
+    code: 443
+    comments: 81
+    blanks: 35
+    files: 4
+  Svg:
+    code: 431
+    comments: 1
+    blanks: 0
+    files: 83
+  Swift:
+    code: 386
+    comments: 39
+    blanks: 26
+    files: 3
+  Zsh:
+    code: 228
+    comments: 54
+    blanks: 50
+    files: 2
+  Fish:
+    code: 199
+    comments: 21
+    blanks: 40
+    files: 1
+  PowerShell:
+    code: 188
+    comments: 40
+    blanks: 41
+    files: 1
+  Html:
+    code: 127
+    comments: 9
+    blanks: 2
+    files: 8
+  JavaScript:
+    code: 72
+    comments: 10
+    blanks: 6
+    files: 2
+  Scheme:
+    code: 72
+    comments: 15
+    blanks: 30
+    files: 1
+  Dockerfile:
+    code: 46
+    comments: 1
+    blanks: 1
+    files: 1
+  Autoconf:
+    code: 10
+    comments: 0
+    blanks: 0
+    files: 1
+  Bitbake:
+    code: 4
+    comments: 1
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 11702
+    blanks: 3986
+    files: 84
+  Text:
+    code: 0
+    comments: 1253
+    blanks: 82
+    files: 36
+total:
+  code: 409139
+  comments: 69336
+  blanks: 51518
+  files: 1791
+---
+
+---
